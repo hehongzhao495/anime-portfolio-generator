@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""一键生成动漫风格个人站（单文件 HTML）。
+"""一键生成风格统一的个人站（单文件 HTML）。
 
 用法:
     python3 generate.py profile.json images/ -o dist/index.html
@@ -44,12 +44,12 @@ def placeholder(label):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="生成动漫风格个人站")
+    ap = argparse.ArgumentParser(description="生成风格统一的个人站")
     ap.add_argument("profile", help="个人信息 JSON，参考 profile.example.json")
     ap.add_argument("images", nargs="?", default="images", help="图片目录（按文件名排序）")
     ap.add_argument("-o", "--output", default="dist/index.html")
     ap.add_argument("--template", default=os.path.join(os.path.dirname(__file__), "template.html"))
-    ap.add_argument("--cartoonize", action="store_true", help="对图片应用动漫化滤镜（需要 Pillow）")
+    ap.add_argument("--cartoonize", action="store_true", help="对图片应用风格化滤镜（需要 Pillow）")
     args = ap.parse_args()
 
     profile = json.load(open(args.profile, encoding="utf-8"))

@@ -1,14 +1,14 @@
-# 动漫个人站生成器 · Anime Portfolio Generator
+# 个人站生成器 · Portfolio Generator
 
-填个人信息、上传图片，**一键生成风格统一的动漫个人站**——单个 HTML 文件，图片全部内嵌，打开就能看，部署到 GitHub Pages 或任意静态托管即可上线。
+填个人信息、上传图片，**一键生成风格统一的个人站**——单个 HTML 文件，图片全部内嵌，打开就能看，部署到 GitHub Pages 或任意静态托管即可上线。
 
-在线示例见 [`examples/xiaoming-demo.html`](examples/xiaoming-demo.html)：虚拟人「小明」的主页，整页配图均为统一的日系动漫重绘。
+在线示例见 [`examples/xiaoming-demo.html`](examples/xiaoming-demo.html)：虚拟人「小明」的主页，整页配图均为统一的统一风格重绘。
 
 ## 特性
 
 - **一键生成**：网页版填表 + 传图，点一下下载成品；也提供命令行版批量生成
 - **风格统一**：深色编辑风版式（Hero / About / 兴趣 / 教育 / 工作 / 奖项 / AI × 实践 / Connect），含滚动动效、ASCII 字符场、问答气泡和图片灯箱
-- **动漫化处理**：内置动漫化滤镜（色块化 + 提饱和）统一照片色调；想要最佳效果，可先用任意 AI 绘图工具把照片重绘成动漫风格再上传
+- **风格化处理**：内置风格化滤镜（色块化 + 提饱和）统一照片色调；想要最佳效果，可先用任意 AI 绘图工具把照片重绘成统一风格再上传
 - **隐私优先**：所有处理都在本地完成，个人信息和图片不会上传到任何服务器
 - **零依赖成品**：生成的是单个 HTML 文件，不需要构建、不需要后端
 
@@ -27,7 +27,7 @@ cp profile.example.json profile.json   # 改成你的信息
 mkdir images                            # 放入图片，按文件名排序对应 20 个位置
 python3 generate.py profile.json images/ -o dist/index.html
 
-# 可选：对图片应用动漫化滤镜（需要 Pillow）
+# 可选：对图片应用风格化滤镜（需要 Pillow）
 pip install pillow
 python3 generate.py profile.json images/ --cartoonize
 ```
@@ -53,7 +53,7 @@ python3 generate.py profile.json images/ --cartoonize
 
 - 生成过程全程本地运行，不联网、不上传
 - 上传前请检查图片里的文字：校徽、证书、参会证、门店招牌、留言纸条、零食包装等都可能带个人信息，不想公开的先改掉、遮掉，或用 AI 重绘时把文字换成虚拟信息
-- 示例中的「小明」为虚构角色，示例图为动漫重绘，不含任何真实个人信息
+- 示例中的「小明」为虚构角色，示例图为风格重绘，不含任何真实个人信息
 
 ## 项目结构
 
